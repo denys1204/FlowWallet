@@ -10,7 +10,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.1.2</version>
+        <version>4.2.0</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
 
@@ -57,7 +57,7 @@
         <!-- Library versions -->
         <mapstruct.version>1.6.3</mapstruct.version>
         <lombok-mapstruct-binding.version>0.2.0</lombok-mapstruct-binding.version>
-        <stripe.version>34.0.0</stripe.version>
+        <stripe.version>34.2.0</stripe.version>
 
         <!--
           The version of the shared libraries (contract, platform, outbox), which must equal the reactor's <version>
@@ -67,7 +67,7 @@
         <flow-wallet-libraries.version>1.0.0-SNAPSHOT</flow-wallet-libraries.version>
 
         <!-- Service images. See docs/adr/0046-services-are-built-into-images-by-jib-on-a-pinned-distroless-base.md. -->
-        <jib-maven-plugin.version>3.5.2</jib-maven-plugin.version>
+        <jib-maven-plugin.version>3.5.3</jib-maven-plugin.version>
         <!--
           A jib goal named on the command line runs in every module, and a library has no main class to start, so only
           the three services set this to false, each naming its image in jib.to.image.
